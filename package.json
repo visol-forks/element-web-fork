@@ -312,7 +312,7 @@
         "vite": "^7.0.1",
         "vite-plugin-node-polyfills": "^0.24.0",
         "web-streams-polyfill": "^4.0.0",
-        "webpack": "^5.89.0",
+        "webpack": "^5.104.1",
         "webpack-bundle-analyzer": "^4.8.0",
         "webpack-cli": "^6.0.0",
         "webpack-dev-server": "^5.0.0",
